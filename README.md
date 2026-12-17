@@ -13,4 +13,4 @@ Desenvolvedor em Foz do Iguaçu (PR). Trabalho com back-end e web na Sommos.Tech
 - **[dtbanking](https://github.com/ciumauri/dtbanking)**: controle de banca em TypeScript. [dtbanking.vercel.app](https://dtbanking.vercel.app)
 
 ## Contato
-[ciumauri@gmail.com](mailto:ciumauri@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ciumauri)
+[mngoliveira@live.com](mailto:mngoliveira@live.com) · [LinkedIn](https://www.linkedin.com/in/ciumauri)
